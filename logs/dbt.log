@@ -1,0 +1,125 @@
+[0m14:54:29.367858 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e32d9288440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e32db28ca50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e32d7dd7890>]}
+
+
+============================== 14:54:29.373329 | 41c64708-f4f6-4c01-be96-f10388f4ede9 ==============================
+[0m14:54:29.373329 [info ] [MainThread]: Running with dbt=1.12.0
+[0m14:54:29.374117 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'printer_width': '80', 'send_anonymous_usage_stats': 'True', 'log_path': 'logs', 'use_experimental_parser': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/root/.dbt', 'hints_enabled': 'True', 'quiet': 'False', 'maximum_seed_size_mib': '1', 'cache_selected_only': 'False', 'invocation_command': 'dbt init dbt_project', 'empty': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'debug': 'False', 'static_parser': 'True', 'partial_parse': 'True', 'write_json': 'True', 'version_check': 'True', 'introspect': 'True', 'target_path': 'None', 'indirect_selection': 'eager', 'log_format': 'default', 'no_print': 'None', 'log_cache_events': 'False'}
+[0m14:54:29.396950 [info ] [MainThread]: Creating dbt configuration folder at /root/.dbt
+[0m14:54:29.399082 [debug] [MainThread]: Starter project path: /root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/include/starter_project
+[0m14:54:29.402630 [info ] [MainThread]: Setting up your profile.
+[0m15:00:46.833407 [error] [MainThread]: [[31mERROR[0m]: Encountered an error:
+
+[0m15:00:46.837099 [error] [MainThread]: Traceback (most recent call last):
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/cli/requires.py", line 190, in wrapper
+    result, success = func(*args, **kwargs)
+                      ~~~~^^^^^^^^^^^^^^^^^
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/cli/requires.py", line 136, in wrapper
+    return func(*args, **kwargs)
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/cli/main.py", line 503, in init
+    results = task.run()
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/task/init.py", line 360, in run
+    self.setup_profile(profile_name)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/task/init.py", line 264, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/task/init.py", line 181, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/task/init.py", line 165, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/task/init.py", line 131, in generate_target_from_input
+    target[key] = click.prompt(
+                  ~~~~~~~~~~~~^
+        text, default=default, hide_input=hide_input, type=type
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/click/termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+  File "/root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/click/termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m15:00:46.840525 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 377.57822, "process_in_blocks": "824", "process_kernel_time": 0.135902, "process_mem_max_rss": "125392", "process_out_blocks": "72", "process_user_time": 1.86266}
+[0m15:00:46.841231 [debug] [MainThread]: Command `dbt init` failed at 15:00:46.841112 after 377.58 seconds
+[0m15:00:46.841743 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e32d7cdde00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e32d7cbaf90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7e32d7ccacf0>]}
+[0m15:00:46.842209 [debug] [MainThread]: Flushing usage events
+[0m15:00:47.278104 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:01:16.101437 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79eac0884440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79eac2894910>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79eabf3d3890>]}
+
+
+============================== 15:01:16.108615 | c1cd5373-7dfa-4d87-ac12-847d47424c32 ==============================
+[0m15:01:16.108615 [info ] [MainThread]: Running with dbt=1.12.0
+[0m15:01:16.109861 [debug] [MainThread]: running dbt with arguments {'no_print': 'None', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'indirect_selection': 'eager', 'log_format': 'default', 'invocation_command': 'dbt init dbt_project', 'use_experimental_parser': 'False', 'printer_width': '80', 'version_check': 'True', 'introspect': 'True', 'profiles_dir': '/root/.dbt', 'target_path': 'None', 'fail_fast': 'False', 'quiet': 'False', 'write_json': 'True', 'use_colors': 'True', 'debug': 'False', 'send_anonymous_usage_stats': 'True', 'hints_enabled': 'True', 'empty': 'None', 'partial_parse': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'cache_selected_only': 'False', 'log_path': 'logs'}
+[0m15:01:16.124565 [debug] [MainThread]: Starter project path: /root/ml/hospital_readmission_prediction/dbt-env/lib/python3.14/site-packages/dbt/include/starter_project
+[0m15:01:16.128318 [info ] [MainThread]: Setting up your profile.
+[0m15:05:44.575780 [info ] [MainThread]: Profile dbt_project written to /root/.dbt/profiles.yml using target's profile_template.yml and your supplied values.
+[0m15:05:44.578008 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m15:05:44.578865 [info ] [MainThread]: dbt version: 1.12.0
+[0m15:05:44.579293 [info ] [MainThread]: python version: 3.14.4
+[0m15:05:44.579704 [info ] [MainThread]: python path: /root/ml/hospital_readmission_prediction/dbt-env/bin/python3
+[0m15:05:44.580102 [info ] [MainThread]: os info: Linux-7.0.0-15-generic-x86_64-with-glibc2.43
+[0m15:05:44.634647 [info ] [MainThread]: Using profiles dir at /root/.dbt
+[0m15:05:44.635321 [info ] [MainThread]: Using profiles.yml file at /root/.dbt/profiles.yml
+[0m15:05:44.635740 [info ] [MainThread]: Using dbt_project.yml file at /root/ml/hospital_readmission_prediction/dbt_project/dbt_project.yml
+[0m15:05:44.636349 [info ] [MainThread]: adapter type: postgres
+[0m15:05:44.636755 [info ] [MainThread]: adapter version: 1.11.0
+[0m15:05:44.783627 [info ] [MainThread]: Configuration:
+[0m15:05:44.784278 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:05:44.784617 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:05:44.784964 [info ] [MainThread]: Required dependencies:
+[0m15:05:44.785344 [debug] [MainThread]: Executing "git --help"
+[0m15:05:44.788285 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:05:44.789009 [debug] [MainThread]: STDERR: "b''"
+[0m15:05:44.789363 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:05:44.789778 [info ] [MainThread]: Connection:
+[0m15:05:44.790152 [info ] [MainThread]:   host: localhost
+[0m15:05:44.790516 [info ] [MainThread]:   port: 5432
+[0m15:05:44.790920 [info ] [MainThread]:   user: admin
+[0m15:05:44.791212 [info ] [MainThread]:   database: readmission_db
+[0m15:05:44.791587 [info ] [MainThread]:   schema: public
+[0m15:05:44.791961 [info ] [MainThread]:   connect_timeout: 10
+[0m15:05:44.792317 [info ] [MainThread]:   role: None
+[0m15:05:44.792693 [info ] [MainThread]:   search_path: None
+[0m15:05:44.793026 [info ] [MainThread]:   keepalives_idle: 0
+[0m15:05:44.793454 [info ] [MainThread]:   sslmode: None
+[0m15:05:44.793750 [info ] [MainThread]:   sslcert: None
+[0m15:05:44.794013 [info ] [MainThread]:   sslkey: None
+[0m15:05:44.794270 [info ] [MainThread]:   sslrootcert: None
+[0m15:05:44.794587 [info ] [MainThread]:   application_name: dbt
+[0m15:05:44.794891 [info ] [MainThread]:   autocommit: False
+[0m15:05:44.795175 [info ] [MainThread]:   retries: 1
+[0m15:05:44.795797 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m15:05:44.862086 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m15:05:44.895003 [debug] [MainThread]: Using postgres connection "debug"
+[0m15:05:44.895710 [debug] [MainThread]: On debug: select 1 as id
+[0m15:05:44.896155 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:05:44.914666 [debug] [MainThread]: SQL status: SELECT 1 in 0.018 seconds
+[0m15:05:44.916276 [debug] [MainThread]: On debug: Close
+[0m15:05:44.916915 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m15:05:44.917333 [info ] [MainThread]: [32mAll checks passed![0m
+[0m15:05:44.917862 [info ] [MainThread]: Your new dbt project "dbt_project" was created!
+Initialized new project in /root/ml/hospital_readmission_prediction/dbt_project/dbt_project
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m15:05:44.919250 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 268.93887, "process_in_blocks": "88", "process_kernel_time": 0.183752, "process_mem_max_rss": "137000", "process_out_blocks": "88", "process_user_time": 2.379791}
+[0m15:05:44.919876 [debug] [MainThread]: Command `dbt init` succeeded at 15:05:44.919707 after 268.94 seconds
+[0m15:05:44.920308 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:05:44.920856 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79eabf60dba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79eabe52b770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x79eabf2c7f00>]}
+[0m15:05:44.921308 [debug] [MainThread]: Flushing usage events
+[0m15:05:45.459231 [debug] [MainThread]: An error was encountered while trying to flush usage events

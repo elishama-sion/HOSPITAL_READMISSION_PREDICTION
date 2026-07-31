@@ -1,0 +1,57 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+dbt-env/
+env/
+*.pkl
+*.joblib
+
+# --- dbt ---
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+profiles.yml
+
+# --- Données ---
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.zip
+
+# --- MLflow ---
+mlruns/
+mlartifacts/
+ml/mlruns/
+ml/mlartifacts/
+
+# --- Node / SvelteKit ---
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+frontend/.env
+
+# --- FastAPI / Backend ---
+backend/__pycache__/
+backend/.env
+
+# --- Docker ---
+database/postgres_data/
+
+# --- Variables d'environnement (secrets) ---
+.env
+.env.local
+*.env
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Jupyter ---
+.ipynb_checkpoints/

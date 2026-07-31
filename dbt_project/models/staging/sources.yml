@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: "raw"
+    schema: public
+    tables:
+      - name: "raw_diabetic_data"
+      - name: "admission_type"
+      - name: "admission_source"
+      - name: "discharge_disposition"
